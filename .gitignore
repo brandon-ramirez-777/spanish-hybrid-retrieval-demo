@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Build artifacts / generated outputs — keep the dir, ignore its contents
+results/*
+!results/.gitkeep
+*.faiss
+*.npz
+
+.DS_Store
+.env
+

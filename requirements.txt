@@ -1,0 +1,13 @@
+# Core
+torch>=2.2
+transformers>=4.41
+sentence-transformers>=3.0
+FlagEmbedding>=1.2.10      # BGE-M3: dense + sparse(lexical) in one model
+rank-bm25>=0.2.2          # sparse (BM25) retriever
+faiss-cpu>=1.8.0
+numpy>=1.26
+pyyaml>=6.0
+# Dev
+pytest>=8.0
+# Optional (query2doc/HyDE LLM expansion). Off by default; only used if an API key is set.
+openai>=1.30

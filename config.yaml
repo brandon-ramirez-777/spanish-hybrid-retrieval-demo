@@ -1,0 +1,31 @@
+# Synonym-robust Spanish hybrid retrieval — config
+embedding_model: "BAAI/bge-m3"          # dense+sparse in one; fallback below
+embedding_fallback: "intfloat/multilingual-e5-large"
+reranker_model: "BAAI/bge-reranker-v2-m3"
+language: "es"
+
+chunking:
+  contextual: true        # prepend an LLM/context summary to each chunk before indexing
+  max_tokens: 256
+  overlap: 32
+
+retrieval:
+  dense_k: 50
+  sparse_k: 50
+  rrf_k: 60               # Reciprocal Rank Fusion constant
+  final_k: 10
+
+rerank:
+  enabled: true
+  candidates: 50          # rerank top-50 -> final_k
+
+expansion:
+  enabled: false          # query2doc/HyDE; auto-enables ONLY if OPENAI_API_KEY (or compatible) is set
+  method: "query2doc"     # one of: query2doc | hyde | none
+  append_original: true   # append expansion to the original query, do NOT replace it
+
+paths:
+  corpus_dir: "data/corpus"
+  golden: "data/eval/golden_queries.jsonl"
+  index_dir: "results/index"
+  results: "results/eval.json"

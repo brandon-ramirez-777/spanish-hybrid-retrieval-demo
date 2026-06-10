@@ -1,0 +1,5 @@
+{"qid": "q1", "query": "¿cómo mantener un automóvil?", "gold": ["doc_auto"], "note": "sinónimo: automóvil vs coche/carro"}
+{"qid": "q2", "query": "cuidados de la computadora", "gold": ["doc_pc"], "note": "sinónimo: computadora vs ordenador"}
+{"qid": "q3", "query": "tratamiento del fallo del riñón", "gold": ["doc_salud"], "note": "término complejo: fallo del riñón vs insuficiencia renal"}
+{"qid": "q4", "query": "duración de la batería del celular", "gold": ["doc_movil"], "note": "sinónimo: celular vs móvil"}
+{"qid": "q5", "query": "métodos de irrigación que ahorran agua", "gold": ["doc_riego"], "note": "sinónimo: irrigación vs riego"}
